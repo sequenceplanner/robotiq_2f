@@ -2,9 +2,9 @@
 
 # Environment configuration
 export GRIPPER_ID="g1"
-export TEMPLATES_DIR="/home/endre/r2r_ws/src/robotiq_2f/robotiq_2f_urscript/templates"
+export TEMPLATES_DIR="/home/endre/rust_ws/robotiq_2f/robotiq_2f_urscript/templates/"
 
-export UR_ADDRESS="192.168.1.31"
+export UR_ADDRESS="192.168.1.241"
 export OVERRIDE_HOST_ADDRESS="127.0.0.1"
 export UR_PORT="30002"
 
